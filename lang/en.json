@@ -746,6 +746,8 @@
       "vice": "Vice",
       "purveyor": "Purveyor",
       "more": "More",
+      "deleteCohort": "Dismiss this cohort",
+      "editCohort": "Edit this cohort",
       "postHint": "Show in chat",
       "adjustments": "Adjustments",
       "stressBonus": "Extra {label} boxes",

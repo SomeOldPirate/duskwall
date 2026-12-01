@@ -236,7 +236,7 @@ group('DW.Hold', {'weak': 'Weak', 'strong': 'Strong'})
 group('DW.Coin', {'label': 'Coin'})
 group('DW.Stash', {'label': 'Stash', 'poor': 'Poor soul (0-10)', 'meager': 'Meager (11-20)', 'modest': 'Modest (21-39)', 'fine': 'Fine (40)'})
 group('DW.Sheet', {'name': 'Name', 'alias': 'Alias', 'look': 'Look', 'crew': 'Crew', 'heritage': 'Heritage', 'heritageHint': 'Family life',
- 'background': 'Background', 'backgroundHint': 'Specific history', 'vice': 'Vice', 'purveyor': 'Purveyor', 'more': 'More', 'postHint': 'Show in chat',
+ 'background': 'Background', 'backgroundHint': 'Specific history', 'vice': 'Vice', 'purveyor': 'Purveyor', 'more': 'More', 'deleteCohort': 'Dismiss this cohort', 'editCohort': 'Edit this cohort', 'postHint': 'Show in chat',
  'adjustments': 'Adjustments', 'stressBonus': 'Extra {label} boxes', 'traumaBonus': 'Extra {label} boxes', 'retired': 'Retired', 'retiredBanner': 'Retired',
  'ratingCap': 'Action ratings can’t go above {n} yet. The crew’s Mastery upgrade raises the limit to 4.',
  'ratingCapGM': 'Action ratings can’t go above {n} yet: the crew needs the Mastery upgrade. Shift-click to override.',

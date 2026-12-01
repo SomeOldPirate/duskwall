@@ -2,7 +2,7 @@
   "id": "duskwall",
   "title": "Blades in the Dark",
   "description": "<p>Blades in the Dark for Foundry VTT V14: scoundrels, crews, claims, factions and clocks in the haunted industrial city of Doskvol. Action, resistance, fortune and engagement rolls with automated stress, trauma and xp; payoff, heat and entanglements; downtime; the full playbooks, crew types and Doskvol factions in compendia.</p><p>Blades in the Dark is © John Harper / One Seven Design and is used under the Creative Commons Attribution 3.0 Unported licence. Unofficial fan implementation.</p>",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.367"

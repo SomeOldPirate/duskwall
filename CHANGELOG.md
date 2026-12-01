@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1
+
+- Crew sheet: cohorts (gangs and experts) now have edit and delete buttons; deleting asks for confirmation first.
+
 ## 0.9.0
 
 First public release, for Foundry VTT V14. Playable, but new: expect rough edges.

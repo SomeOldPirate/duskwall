@@ -52,6 +52,10 @@
             <small>{{kindLabel}}{{#if types}}: {{types}}{{/if}}{{#if elite}} · {{localize "DW.Cohort.elite"}}{{/if}}</small>
           </div>
           <button type="button" class="dw-btn dw-btn--small" data-action="cohortRoll" data-tooltip="{{localize 'DW.Cohort.rollHint'}}"><i class="fa-solid fa-dice-d6"></i> {{pool}}d</button>
+          <span class="dw-cohort__ctl">
+            <a data-action="itemEdit" data-tooltip="{{localize 'DW.Sheet.editCohort'}}"><i class="fa-solid fa-pen"></i></a>
+            {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'DW.Sheet.deleteCohort'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+          </span>
         </header>
         <div class="dw-cohort__stats">
           <span>{{localize "DW.Cohort.qualityLabel"}} <strong>{{quality}}</strong></span>

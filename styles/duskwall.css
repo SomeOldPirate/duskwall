@@ -412,6 +412,9 @@ ul.dw-members { list-style: none; padding: 0; margin: 6px 0 0; }
 .dw-cohort header div { flex: 1; display: flex; flex-direction: column; }
 .dw-cohort header strong { font-family: var(--dw-head); text-transform: uppercase; letter-spacing: 0.05em; }
 .dw-cohort header small { color: var(--dw-mute); }
+.dw-cohort__ctl { display: flex; flex-direction: column; gap: 6px; font-size: 12px; opacity: 0.45; }
+.dw-cohort:hover .dw-cohort__ctl { opacity: 1; }
+.dw-cohort__ctl a:hover { color: var(--dw-blood, #8a1c1c); }
 .dw-cohort__stats { display: flex; gap: 14px; font-size: 13px; margin: 6px 0; }
 .dw-cohort__harm { display: flex; gap: 8px; flex-wrap: wrap; }
 .dw-cohort p { margin: 4px 0 0; font-size: 13px; }
